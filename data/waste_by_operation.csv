@@ -1,0 +1,17 @@
+company,year,category_as_reported,waste_type,operation,tonnes
+Electrolux,2025,Diverted,Non-hazardous,Recycling,148362
+Electrolux,2025,Diverted,Non-hazardous,Incineration with energy recovery,1994
+Electrolux,2025,Diverted,Hazardous,Recycling,1935
+Electrolux,2025,Diverted,Hazardous,Incineration with energy recovery,584
+Electrolux,2025,Disposal,Non-hazardous,Landfilling,1231
+Electrolux,2025,Disposal,Hazardous,Landfilling,87
+Husqvarna,2024,Diverted,Non-hazardous,Recycling,16877
+Husqvarna,2024,Diverted,Non-hazardous,Other recovery,1102
+Husqvarna,2024,Diverted,Hazardous,Recycling,242
+Husqvarna,2024,Diverted,Hazardous,Other recovery,136
+Husqvarna,2024,Disposal,Non-hazardous,Incineration,223
+Husqvarna,2024,Disposal,Non-hazardous,Landfilling,2783
+Husqvarna,2024,Disposal,Non-hazardous,Other disposal,130
+Husqvarna,2024,Disposal,Hazardous,Incineration,73
+Husqvarna,2024,Disposal,Hazardous,Landfilling,322
+Husqvarna,2024,Disposal,Hazardous,Other disposal,2125
